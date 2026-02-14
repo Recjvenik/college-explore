@@ -1,0 +1,452 @@
+[
+    {
+        "id": 1,
+        "name": "Indian Institute of Technology Delhi",
+        "type": "central",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.5450,
+        "lng": 77.1926
+    },
+    {
+        "id": 2,
+        "name": "Jawaharlal Nehru University",
+        "type": "central",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.5402,
+        "lng": 77.1662
+    },
+    {
+        "id": 3,
+        "name": "Delhi University",
+        "type": "central",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.6878,
+        "lng": 77.2100
+    },
+    {
+        "id": 4,
+        "name": "Jamia Millia Islamia",
+        "type": "central",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.5616,
+        "lng": 77.2807
+    },
+    {
+        "id": 5,
+        "name": "IIIT Delhi",
+        "type": "state",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.5459,
+        "lng": 77.2732
+    },
+    {
+        "id": 6,
+        "name": "Netaji Subhas University of Technology",
+        "type": "state",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.6085,
+        "lng": 77.0327
+    },
+    {
+        "id": 7,
+        "name": "Ambedkar University Delhi",
+        "type": "state",
+        "state": "Delhi",
+        "city": "New Delhi",
+        "lat": 28.6763,
+        "lng": 77.2504
+    },
+    {
+        "id": 8,
+        "name": "Amity University Noida",
+        "type": "private",
+        "state": "Delhi",
+        "city": "Noida",
+        "lat": 28.5440,
+        "lng": 77.3340
+    },
+    {
+        "id": 9,
+        "name": "Shiv Nadar University",
+        "type": "private",
+        "state": "Delhi",
+        "city": "Greater Noida",
+        "lat": 28.5275,
+        "lng": 77.5730
+    },
+    {
+        "id": 10,
+        "name": "Indian Institute of Technology Bombay",
+        "type": "central",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "lat": 19.1334,
+        "lng": 72.9133
+    },
+    {
+        "id": 11,
+        "name": "University of Mumbai",
+        "type": "state",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "lat": 18.9785,
+        "lng": 72.8317
+    },
+    {
+        "id": 12,
+        "name": "Savitribai Phule Pune University",
+        "type": "state",
+        "state": "Maharashtra",
+        "city": "Pune",
+        "lat": 18.5574,
+        "lng": 73.8263
+    },
+    {
+        "id": 13,
+        "name": "College of Engineering Pune",
+        "type": "state",
+        "state": "Maharashtra",
+        "city": "Pune",
+        "lat": 18.5293,
+        "lng": 73.8564
+    },
+    {
+        "id": 14,
+        "name": "VJTI Mumbai",
+        "type": "state",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "lat": 19.0222,
+        "lng": 72.8561
+    },
+    {
+        "id": 15,
+        "name": "Symbiosis International University",
+        "type": "private",
+        "state": "Maharashtra",
+        "city": "Pune",
+        "lat": 18.5167,
+        "lng": 73.8310
+    },
+    {
+        "id": 16,
+        "name": "MIT World Peace University",
+        "type": "private",
+        "state": "Maharashtra",
+        "city": "Pune",
+        "lat": 18.5161,
+        "lng": 73.8067
+    },
+    {
+        "id": 17,
+        "name": "Tata Institute of Social Sciences",
+        "type": "central",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "lat": 19.0413,
+        "lng": 72.8635
+    },
+    {
+        "id": 18,
+        "name": "Indian Institute of Science",
+        "type": "central",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "lat": 13.0219,
+        "lng": 77.5671
+    },
+    {
+        "id": 19,
+        "name": "National Institute of Technology Karnataka",
+        "type": "central",
+        "state": "Karnataka",
+        "city": "Surathkal",
+        "lat": 13.0108,
+        "lng": 74.7938
+    },
+    {
+        "id": 20,
+        "name": "University Visvesvaraya College of Engineering",
+        "type": "state",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "lat": 12.9775,
+        "lng": 77.5900
+    },
+    {
+        "id": 21,
+        "name": "BMS College of Engineering",
+        "type": "state",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "lat": 12.9412,
+        "lng": 77.5643
+    },
+    {
+        "id": 22,
+        "name": "RV College of Engineering",
+        "type": "private",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "lat": 12.9237,
+        "lng": 77.4987
+    },
+    {
+        "id": 23,
+        "name": "PES University",
+        "type": "private",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "lat": 12.9346,
+        "lng": 77.5362
+    },
+    {
+        "id": 24,
+        "name": "Manipal Academy of Higher Education",
+        "type": "private",
+        "state": "Karnataka",
+        "city": "Manipal",
+        "lat": 13.3525,
+        "lng": 74.7923
+    },
+    {
+        "id": 25,
+        "name": "Christ University",
+        "type": "private",
+        "state": "Karnataka",
+        "city": "Bengaluru",
+        "lat": 12.9343,
+        "lng": 77.6058
+    },
+    {
+        "id": 26,
+        "name": "Indian Institute of Technology Madras",
+        "type": "central",
+        "state": "Tamil Nadu",
+        "city": "Chennai",
+        "lat": 12.9916,
+        "lng": 80.2336
+    },
+    {
+        "id": 27,
+        "name": "Anna University",
+        "type": "state",
+        "state": "Tamil Nadu",
+        "city": "Chennai",
+        "lat": 13.0108,
+        "lng": 80.2354
+    },
+    {
+        "id": 28,
+        "name": "Madras University",
+        "type": "state",
+        "state": "Tamil Nadu",
+        "city": "Chennai",
+        "lat": 13.0633,
+        "lng": 80.2778
+    },
+    {
+        "id": 29,
+        "name": "PSG College of Technology",
+        "type": "state",
+        "state": "Tamil Nadu",
+        "city": "Coimbatore",
+        "lat": 11.0226,
+        "lng": 77.0027
+    },
+    {
+        "id": 30,
+        "name": "VIT University",
+        "type": "private",
+        "state": "Tamil Nadu",
+        "city": "Vellore",
+        "lat": 12.9692,
+        "lng": 79.1559
+    },
+    {
+        "id": 31,
+        "name": "SRM Institute of Science and Technology",
+        "type": "private",
+        "state": "Tamil Nadu",
+        "city": "Chennai",
+        "lat": 12.8231,
+        "lng": 80.0444
+    },
+    {
+        "id": 32,
+        "name": "SASTRA Deemed University",
+        "type": "private",
+        "state": "Tamil Nadu",
+        "city": "Thanjavur",
+        "lat": 10.7618,
+        "lng": 79.1596
+    },
+    {
+        "id": 33,
+        "name": "National Institute of Technology Tiruchirappalli",
+        "type": "central",
+        "state": "Tamil Nadu",
+        "city": "Tiruchirappalli",
+        "lat": 10.7593,
+        "lng": 78.8152
+    },
+    {
+        "id": 34,
+        "name": "Indian Institute of Technology Kanpur",
+        "type": "central",
+        "state": "Uttar Pradesh",
+        "city": "Kanpur",
+        "lat": 26.5123,
+        "lng": 80.2329
+    },
+    {
+        "id": 35,
+        "name": "Indian Institute of Technology BHU",
+        "type": "central",
+        "state": "Uttar Pradesh",
+        "city": "Varanasi",
+        "lat": 25.2677,
+        "lng": 82.9913
+    },
+    {
+        "id": 36,
+        "name": "Banaras Hindu University",
+        "type": "central",
+        "state": "Uttar Pradesh",
+        "city": "Varanasi",
+        "lat": 25.2677,
+        "lng": 82.9913
+    },
+    {
+        "id": 37,
+        "name": "Aligarh Muslim University",
+        "type": "central",
+        "state": "Uttar Pradesh",
+        "city": "Aligarh",
+        "lat": 27.9120,
+        "lng": 78.0724
+    },
+    {
+        "id": 38,
+        "name": "Lucknow University",
+        "type": "state",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "lat": 26.8622,
+        "lng": 80.9404
+    },
+    {
+        "id": 39,
+        "name": "HBTU Kanpur",
+        "type": "state",
+        "state": "Uttar Pradesh",
+        "city": "Kanpur",
+        "lat": 26.4583,
+        "lng": 80.3230
+    },
+    {
+        "id": 40,
+        "name": "Amity University Lucknow",
+        "type": "private",
+        "state": "Uttar Pradesh",
+        "city": "Lucknow",
+        "lat": 26.8309,
+        "lng": 80.9006
+    },
+    {
+        "id": 41,
+        "name": "Bennett University",
+        "type": "private",
+        "state": "Uttar Pradesh",
+        "city": "Greater Noida",
+        "lat": 28.4505,
+        "lng": 77.5840
+    },
+    {
+        "id": 42,
+        "name": "Galgotias University",
+        "type": "private",
+        "state": "Uttar Pradesh",
+        "city": "Greater Noida",
+        "lat": 28.3564,
+        "lng": 77.5410
+    },
+    {
+        "id": 43,
+        "name": "University of Hyderabad",
+        "type": "central",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.4602,
+        "lng": 78.3327
+    },
+    {
+        "id": 44,
+        "name": "Indian Institute of Technology Hyderabad",
+        "type": "central",
+        "state": "Telangana",
+        "city": "Sangareddy",
+        "lat": 17.5928,
+        "lng": 78.1223
+    },
+    {
+        "id": 45,
+        "name": "Osmania University",
+        "type": "state",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.4126,
+        "lng": 78.5229
+    },
+    {
+        "id": 46,
+        "name": "JNTU Hyderabad",
+        "type": "state",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.4933,
+        "lng": 78.3922
+    },
+    {
+        "id": 47,
+        "name": "BITS Pilani Hyderabad",
+        "type": "private",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.5442,
+        "lng": 78.5735
+    },
+    {
+        "id": 48,
+        "name": "IIIT Hyderabad",
+        "type": "central",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.4453,
+        "lng": 78.3484
+    },
+    {
+        "id": 49,
+        "name": "Mahindra University",
+        "type": "private",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.5398,
+        "lng": 78.3041
+    },
+    {
+        "id": 50,
+        "name": "ICFAI Foundation for Higher Education",
+        "type": "private",
+        "state": "Telangana",
+        "city": "Hyderabad",
+        "lat": 17.2280,
+        "lng": 78.4279
+    }
+]
